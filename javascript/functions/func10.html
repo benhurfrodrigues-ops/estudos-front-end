@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pr-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funções - 10</title>
+</head>
+<body>
+    <script>
+        let numeros = [];
+        function media(...numeros){
+            let soma = numeros.reduce((acumulador, valorAtual) => {
+                return console.log(acumulador, valorAtual);
+            }, 0);
+        }
+        console.log(media());
+    </script>
+</body>
+</html>

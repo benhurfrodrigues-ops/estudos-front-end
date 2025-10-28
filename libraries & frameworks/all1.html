@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <h1>Dashboard da Turma</h1>
+    <h2>Pizzas Preferidas</h2>
+
+    <button id="btn">Clique aqui</button>
+    <canvas id="grafico" width="400" height="100"></canvas>
+    <script>
+        /*document.getElementById("btn").addEventListener("click", () => {
+            alert("Botão clicado!")
+        })*/
+       const botao = document.getElementById("btn");
+
+       botao.addEventListener("click", () => {
+            const ctx = document.getElementById("grafico");
+
+            new Chart(ctx, {
+                type: 'pie',
+                data: {
+                    labels: ['Calabresa', 'Marguerita', 'Portuguesa', 'Tomate seco com Rúcula'],
+                    datasets: [{
+                        data: [10, 5, 4, 1],
+                        backgroundColor: ['#36a2eb', '#ff6384', '#ffce56', '#de68c4']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false
+                }
+            });
+       });
+    </script>
+</body>
+</html>

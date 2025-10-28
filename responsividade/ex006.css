@@ -1,0 +1,27 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+:root{
+    --cor1: #35DFD4;
+    --cor2: #4F7D96;
+    --cor3: #AF9EAB;
+    --cor4: #F0D2D3;
+    --cor5: #A3B7EB;
+
+    --titulo: 'Roboto';
+}
+body{
+    display: grid;
+}
+h1{
+    font-family: var(--titulo);
+}
+h2{
+    font-family: var(--titulo);
+}

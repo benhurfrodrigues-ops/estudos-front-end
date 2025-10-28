@@ -1,0 +1,76 @@
+@charset "UTF-8";
+/* Será usada uma paleta de cores análogas, mais puxada pra marrom, amarelo e vermelho*/
+/*OBS: Fiz umas gambiarras com divs, deu certo KKKKKKKKKKK*/
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; /*Configurações iniciais para não dar erro*/
+    font-family: sans-serif;
+}
+:root{
+    --title-color: rgb(212, 155, 80); /*Cor do título*/
+    --main-color: rgb(117, 58, 30); /*Cor de fundo do main*/
+    --footer-color: rgb(105, 46, 19);
+}
+header{
+    background-color: rgb(165, 81, 42);
+    padding: 1vw;
+}
+header>h1{
+    text-align: center;
+    padding: 1vw;
+}
+main{
+    background-color: var(--main-color);
+    display: grid;
+    grid-template-columns: 20vw 20vw 20vw 20vw 18vw; /*Criando 5 colunas grid*/
+    grid-template-rows: 30vh 30vh 30vh; /*Criando 3 linhas grid*/
+    padding: 1vw;
+}
+footer{
+    background-color: var(--footer-color);
+    padding: 1vw;
+}
+.flex-container{
+    display: flex;
+    gap: 10vw;
+}
+.flex-item{
+    align-self: center;
+}
+.grid-item-1{
+    grid-column-start: 1; 
+    grid-column-end: 2; /*Este grid item vai ocupar a 1º e a 2º colunas*/
+}
+.grid-item-2{
+    grid-column-start: 3;
+    grid-column-end: 4; /*Este grid item vai ocupar a 3º e a 4º colunas*/
+}
+.grid-item-3{
+    grid-column-start: 5; /*Este grid item vai ocupar a 5º coluna*/
+}
+.grid-item-4{
+    grid-row-start: 3; /*Este grid item vai ocupar a 3º linha*/
+}
+img{
+    width: 30vw;
+    height: 30vh;
+}
+.e-img{
+    width: 15vw;
+}
+.p-padding{
+    padding: 2vw 5vw 2vw 5vw;
+}
+a.link-inicial{
+    color: var(--title-color);
+}
+a.link-main{
+    color: var(--title-color);
+}
+h1,h2,h3,p{
+    color: var(--title-color);
+}
+h2{
+    padding: 2vw;
+}

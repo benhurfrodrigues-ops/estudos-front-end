@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr = [];
+        for(let i = 1; i <= 5; i++){
+            arr.push(Number(prompt(`Digite o ${i}º número`)));
+        }
+        let maior = Infinity;
+        for(let i = 0; i < arr.length; i++){
+            if(arr[i] < maior){
+                maior = i;
+            }
+        }
+        console.log(maior);
+    </script>
+</body>
+</html>

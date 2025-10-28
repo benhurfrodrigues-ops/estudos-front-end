@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 1vh 0;
+        }
+        div{
+            display: flex;
+            height: 25vh;
+        }
+        #red{
+            background-color: rgb(255, 125, 125);
+            flex-grow: 1;
+        }
+        #green{
+            background-color: rgb(125, 255, 125);
+            flex-grow: 2;
+        }
+        #blue{
+            background-color: rgb(125, 125, 255);
+            flex-grow: 3;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <div id="red">Card - 1</div>
+        <div id="green">Card - 2</div>
+        <div id="blue">Card - 3</div>
+    </div>
+</body>
+</html>

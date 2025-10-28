@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let alunos = [
+            nomes = {
+                a1: "Benhur",
+                a2: "Luizi",
+                a3: "Davi"
+            },
+            notas = {
+                n1: 10,
+                n2: 8.5,
+                n3: 9
+            }
+        ]
+        function aprRepr(){
+            if(notas >= 7){
+                console.log("Aprovado!");
+            }
+            else if(notas >= 5 && notas < 7){
+                console.log("Recuperação");
+            }
+            else{
+                console.log("Reprovado");
+            }
+        }
+        console.log(alunos.forEach(aprRepr(notas)));
+    </script>
+</body>
+</html>

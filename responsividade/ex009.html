@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsividade - 9</title>
+    <style>
+        html{
+            box-sizing: border-box;
+            background-color: rgb(219, 219, 219);
+            font-family: sans-serif;
+        }
+        #flex{
+            display: flex;
+            flex-wrap: nowrap;
+            gap: 1vw;
+        }
+        #c1, #c2, #c3{
+            background-color: rgb(255, 255, 255);
+            width: 30vw;
+            padding: 1vw;
+        }
+        @media (max-width: 900px){
+            #flex:nth-child(3){
+                flex-wrap: wrap;
+            }
+            #c1, #c2{
+                width: 44vw;
+            }
+            #c3{
+                width: 98vw;
+            }
+        }
+        @media (max-width: 600px){
+            #flex{
+                flex-wrap: wrap;
+            }
+            #c1, #c2, #c3{
+                width: 99vw;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="flex">
+        <div id="c1">
+            <h2>Card 1</h2>
+            <p>Texto do card.</p>
+        </div>
+        <div id="c2">
+            <h2>Card 2</h2>
+            <p>Texto do card.</p>
+        </div>
+        <div id="c3">
+            <h2>Card 3</h2>
+            <p>Texto do card.</p>
+        </div>
+    </div>    
+</body>
+</html>

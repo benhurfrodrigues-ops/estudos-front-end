@@ -1,0 +1,32 @@
+@charset "UTF-8";
+
+*{
+    margin: 0;
+    padding: 0;
+}
+main{
+    display: grid;
+    grid-template-areas:
+    "A B B"
+    "A C C"
+    "A C C"
+    "D D D"
+}
+h1{
+    grid-area: A;
+    background-color: brown;
+    height: 80vh;
+}
+span{
+    grid-area: B;
+    background-color: blueviolet;
+}
+p{
+    grid-area: C;
+    background-color: coral;
+}
+footer{
+    grid-area: D;
+    background-color: aquamarine;
+    height: 20vh;
+}

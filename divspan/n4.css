@@ -1,0 +1,28 @@
+@charset "UTF-8";
+
+span{
+    color: white;
+}
+#produto1{
+    padding: 10px;
+    margin: 0px 0px 5px 0px;
+    background-color: red;
+}
+#produto2{
+    padding: 10px;
+    margin: 0px 0px 5px 0px;
+    background-color: green;
+}
+#produto3{
+    padding: 10px;
+    margin: 0px 0px 5px 0px;
+    background-color: blue;
+}
+#nome{
+    padding: 10px;
+    margin: 0px 0px 5px 0px;
+    color: orangered;
+}
+#texto-destacado{
+    color: blue;
+}

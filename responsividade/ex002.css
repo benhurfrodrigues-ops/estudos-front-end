@@ -1,0 +1,21 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+CA:wght@100..400&display=swap'); /*Fonte Manuscrita*/
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');/*Fonte sem serifa*/
+
+:root{
+    --cor1: #0500F0;
+    --cor2: #0045EB;
+    --cor3: #008FEB;
+    --cor4: #00D9EB;
+
+    --fonteTitulo: 'Playwrite CA';
+    --fonteSubtitulo: 'Roboto';
+}
+#titulo{
+    font-family: var(--fonteTitulo);    
+    text-align: center;
+}
+.subtitulo{
+    font-family: var(--fonteSubtitulo);
+}

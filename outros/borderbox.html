@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model + border-box</title>
+    <style>
+        *{
+            font-family: sans-serif;
+        }
+        #flex{
+            display: flex;
+            flex-wrap: nowrap;
+            gap: 10px;
+        }
+        #cb{
+            width: 260px;
+            height: 150px;
+            padding: 10px;
+            border: 3px solid rgb(68, 68, 255);
+            background-color: rgb(180, 214, 243);
+        }
+        #bb{
+            box-sizing: border-box;
+            width: 260px;
+            height: 150px;
+            padding: 10px;
+            border: 3px solid rgb(68, 68, 255);
+            background-color: rgb(180, 214, 243);
+        }
+    </style>
+</head>
+<body>
+        <div id="flex">
+            <div id="cb">
+                <h2>content-box</h2>
+                <p>Esta caixa mede 260px + padding + border (fica mais larga que 260px).</p>
+            </div>
+            <div id="bb">
+                <h2>border-box</h2>
+                <p>Aqui o total já é 260px incluindo padding + border(mais previsível).</p>
+            </div>
+        </div>
+</body>
+</html>

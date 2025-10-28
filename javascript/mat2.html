@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fatorial</title>
+</head>
+<body>
+    <script>
+        let n = Number(prompt("Digite o número que você quer o fatorial"));
+        function antecessor(n){ //função para encontrar o antecessor
+            for(let i = 0; i < n; i++){
+                console.log(n - i);
+            }
+        }
+        antecessor(n);
+        let ns = []; // array para colocar os antecessores
+        ns.push(antecessor(n)); // colocar os antecessores no array
+        
+    </script>
+</body>
+</html>

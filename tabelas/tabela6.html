@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: sans-serif;
+        }
+        table, tr, td{
+            border: 1px solid black;
+            padding: 5px;
+            border-collapse: collapse;
+        }
+        td{
+            text-align: center;
+        }
+        th{
+            padding: 5px;
+        }
+        table{
+            width: 99vw;
+        }
+        tbody>tr:nth-child(2n+1){
+            background-color: rgb(172, 172, 172);
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>Dia</th>
+                <th>Tarefa</th>
+                <th>Horário</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Domingo</td>
+                <td>Parar a guerra na Ucrânia</td>
+                <td>06:00</td>
+            </tr>
+            <tr>
+                <td>Segunda</td>
+                <td>Reviver o Michael Jackson</td>
+                <td>09:00</td>
+            </tr>
+            <tr>
+                <td>Terça</td>
+                <td>Comprar uma Makita</td>
+                <td>07:99</td>
+            </tr>
+            <tr>
+                <td>Quarta</td>
+                <td>Jogar Minecraft com Jenny Mod</td>
+                <td>25:00</td>
+            </tr>
+            <tr>
+                <td>Quinta</td>
+                <td>Escutar Phonk no volume máximo</td>
+                <td>03:00</td>
+            </tr>
+            <tr>
+                <td>Sexta</td>
+                <td>Entrar em contato com extraterrestres</td>
+                <td>12:30</td>
+            </tr>
+            <tr>
+                <td>Sábado</td>
+                <td>Tomar remédio pra hemorroida</td>
+                <td>19:39</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th colspan="3">Total de tarefas: 7</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

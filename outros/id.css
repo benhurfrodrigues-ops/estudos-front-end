@@ -1,0 +1,31 @@
+@charset "UTF-8";
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff;
+    margin: 0;
+}
+#titulo{
+    color: red;
+    text-transform: uppercase;
+}
+.botao{
+    padding: .75rem 1rem;
+    border-radius: 8px;
+}
+.primario{
+    background-color: rgb(34, 34, 209);
+    color: #fff;
+}
+.secundario{
+    background-color: #fff;
+    color: rgb(34, 34, 209);
+    border: 1px solid rgb(34, 34, 209);
+}
+.botao.primario{
+    box-shadow: 0 2px 6px rgba(0,0,0,.15);
+}
+h1,h2,h3{
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.2;
+}

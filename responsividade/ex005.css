@@ -1,0 +1,25 @@
+@charset "UTF-8";
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+main{
+    display: grid;
+    grid-template-areas: 
+    "A B B"
+    "C C D";
+}
+.a{
+    grid-area: A;
+}
+.b{
+    grid-area: B;
+}
+.c{
+    grid-area: C;
+}
+.d{
+    grid-area: D;
+}
